@@ -1,0 +1,105 @@
+{
+  "components": [
+    {
+      "label": "Enter Employee Id",
+      "type": "number",
+      "layout": {
+        "row": "Row_10j8wrl",
+        "columns": null
+      },
+      "id": "Field_1ijwv5p",
+      "key": "employeeId"
+    },
+    {
+      "label": "Enter Requested Leave Days",
+      "type": "number",
+      "layout": {
+        "row": "Row_0rcqhx0",
+        "columns": null
+      },
+      "id": "Field_0y5pawh",
+      "key": "leaveRequest"
+    },
+    {
+      "subtype": "date",
+      "dateLabel": "leave start date",
+      "type": "datetime",
+      "layout": {
+        "row": "Row_1sudde7",
+        "columns": null
+      },
+      "id": "Field_080xikc",
+      "key": "leaveStartDate"
+    },
+    {
+      "subtype": "date",
+      "dateLabel": "leave end date",
+      "type": "datetime",
+      "layout": {
+        "row": "Row_005vdcx",
+        "columns": null
+      },
+      "id": "Field_18154ov",
+      "key": "leaveEndDate"
+    },
+    {
+      "label": "Reason",
+      "values": [
+        {
+          "label": "Rice ceremony",
+          "value": "Rice ceremony"
+        },
+        {
+          "label": "Personal",
+          "value": "Personal"
+        },
+        {
+          "label": "Marriage(Family/Self)",
+          "value": "Marriage(Family/Self)"
+        },
+        {
+          "label": "Sick leave",
+          "value": "Sick leave"
+        },
+        {
+          "label": "Official work",
+          "value": "Official work"
+        },
+        {
+          "label": "Relocation leave",
+          "value": "Relocation leave"
+        },
+        {
+          "label": "Not listed",
+          "value": "Not listed"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_1h1bfwu",
+        "columns": null
+      },
+      "id": "Field_1xupp38",
+      "key": "reason"
+    },
+    {
+      "label": "Reset",
+      "action": "reset",
+      "type": "button",
+      "layout": {
+        "row": "Row_14wzwuu",
+        "columns": null
+      },
+      "id": "Field_0rmzmpt"
+    }
+  ],
+  "type": "default",
+  "id": "Leave_application_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.6.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.30.0"
+  },
+  "schemaVersion": 17
+}

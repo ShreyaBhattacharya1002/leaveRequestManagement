@@ -1,0 +1,43 @@
+{
+  "components": [
+    {
+      "text": "# Manager Approval Form",
+      "type": "text",
+      "layout": {
+        "row": "Row_1mchvra",
+        "columns": null
+      },
+      "id": "Field_0chfw20"
+    },
+    {
+      "label": "Do you want to approve or reject ?",
+      "values": [
+        {
+          "label": "Approve",
+          "value": "Approve"
+        },
+        {
+          "label": "Reject",
+          "value": "Reject"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_1x4fwqm",
+        "columns": null
+      },
+      "id": "Field_0lb8qch",
+      "key": "status",
+      "defaultValue": "Approve"
+    }
+  ],
+  "type": "default",
+  "id": "manager_approval_rejection",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.6.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.30.0"
+  },
+  "schemaVersion": 17
+}

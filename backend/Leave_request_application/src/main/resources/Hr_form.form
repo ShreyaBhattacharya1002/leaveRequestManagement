@@ -1,0 +1,43 @@
+{
+  "components": [
+    {
+      "text": "# HR Approval Form",
+      "type": "text",
+      "layout": {
+        "row": "Row_0v672nz",
+        "columns": null
+      },
+      "id": "Field_10xuny7"
+    },
+    {
+      "label": "Do you wat to approve o reject ?",
+      "values": [
+        {
+          "label": "Approve",
+          "value": "Approve"
+        },
+        {
+          "label": "Reject",
+          "value": "Reject"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_1oujk3d",
+        "columns": null
+      },
+      "id": "Field_1e0xxuc",
+      "key": "hrStatus",
+      "defaultValue": "value"
+    }
+  ],
+  "type": "default",
+  "id": "Hr_approval_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.6.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.30.0"
+  },
+  "schemaVersion": 17
+}
